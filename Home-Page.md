@@ -1,0 +1,1 @@
+The home page allows you to search recipes using the search bar. Each ingredient is separated by a comma (,), and send a request to our AI model (Gemini API) to generate recipes.
