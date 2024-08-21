@@ -1,0 +1,1 @@
+![](https://cdn.discordapp.com/attachments/1267999695180140639/1270539530809770108/MealMatch_Logo.png?ex=66c72f65&is=66c5dde5&hm=a44d683a26cadede4b86c488cc98829e30c03a164a97cea4e3e0c68f1d711b1d&)
